@@ -7,16 +7,16 @@
 
 ## 대표 프로젝트
 
-<p><a href="https://github.com/skku970412/mnist-cnn-fpga"><img align="left" width="48" height="48" src="assets/fpga.svg" alt=""></a><strong><a href="https://github.com/skku970412/mnist-cnn-fpga">MNIST CNN 가속기</a></strong> &nbsp;<code>Verilog</code> &nbsp;<a href="https://github.com/skku970412/mnist-cnn-fpga/blob/main/results/mnist_board_accuracy_100_conv1k9_conv2out16_fc10_final.csv">보드&nbsp;기록</a><br>
+<p><a href="https://github.com/skku970412/mnist-cnn-fpga"><img align="left" width="40" height="40" src="assets/fpga.svg" alt=""></a><strong><a href="https://github.com/skku970412/mnist-cnn-fpga">MNIST CNN 가속기</a></strong> &nbsp;<code>Verilog</code> &nbsp;<a href="https://github.com/skku970412/mnist-cnn-fpga/blob/main/results/mnist_board_accuracy_100_conv1k9_conv2out16_fc10_final.csv">측정값</a><br>
 100&nbsp;MHz에서 MAC 병렬화로 연산 시간을 <strong>8.938&nbsp;ms에서 0.675&nbsp;ms</strong>로 줄였습니다.</p>
 
-<p><a href="https://github.com/skku970412/2025_W_URP_DDR2_bkctrl_sched"><img align="left" width="48" height="48" src="assets/memory.svg" alt=""></a><strong><a href="https://github.com/skku970412/2025_W_URP_DDR2_bkctrl_sched">DDR2 컨트롤러</a></strong> &nbsp;<code>SystemVerilog</code> &nbsp;<a href="https://github.com/skku970412/2025_W_URP_DDR2_bkctrl_sched/tree/main/script.zip/LOGS">실험&nbsp;로그</a><br>
+<p><a href="https://github.com/skku970412/2025_W_URP_DDR2_bkctrl_sched"><img align="left" width="40" height="40" src="assets/memory.svg" alt=""></a><strong><a href="https://github.com/skku970412/2025_W_URP_DDR2_bkctrl_sched">DDR2 컨트롤러</a></strong> &nbsp;<code>SystemVerilog</code> &nbsp;<a href="https://github.com/skku970412/2025_W_URP_DDR2_bkctrl_sched/tree/main/script.zip/LOGS">로그</a><br>
 행 충돌, 읽기·쓰기 혼합 등 <strong>7가지 시나리오</strong>에서 스케줄러별 읽기 지연과 공정성을 비교했습니다.</p>
 
-<p><a href="https://github.com/skku970412/SAR-ADC"><img align="left" width="48" height="48" src="assets/adc.svg" alt=""></a><strong><a href="https://github.com/skku970412/SAR-ADC">8-bit SAR ADC</a></strong> &nbsp;<code>Spectre</code> &nbsp;<a href="https://github.com/skku970412/SAR-ADC/blob/main/SAR_ADC_01-16.pdf">설계&nbsp;보고서</a><br>
+<p><a href="https://github.com/skku970412/SAR-ADC"><img align="left" width="40" height="40" src="assets/adc.svg" alt=""></a><strong><a href="https://github.com/skku970412/SAR-ADC">8-bit SAR ADC</a></strong> &nbsp;<code>Spectre</code> &nbsp;<a href="https://github.com/skku970412/SAR-ADC/blob/main/SAR_ADC_01-16.pdf">보고서</a><br>
 1&nbsp;MS/s로 시뮬레이션한 5개 공정 코너에서 <strong>ENOB&nbsp;7.90~7.92&nbsp;bit</strong>를 얻었습니다.</p>
 
-<p><a href="https://github.com/skku970412/final_proj_EE_jolup"><img align="left" width="48" height="48" src="assets/charge.svg" alt=""></a><strong><a href="https://github.com/skku970412/final_proj_EE_jolup">YOLO-Charge</a></strong> &nbsp;<code>Arduino</code> &nbsp;<a href="https://github.com/skku970412/final_proj_EE_jolup/blob/main/assets/yolo-charge-poster.png">포스터</a><br>
+<p><a href="https://github.com/skku970412/final_proj_EE_jolup"><img align="left" width="40" height="40" src="assets/charge.svg" alt=""></a><strong><a href="https://github.com/skku970412/final_proj_EE_jolup">YOLO-Charge</a></strong> &nbsp;<code>Arduino</code> &nbsp;<a href="https://github.com/skku970412/final_proj_EE_jolup/blob/main/assets/yolo-charge-poster.png">포스터</a><br>
 모형 차량의 번호판 인증 후 무선 충전 코일을 <strong>±0.7&nbsp;cm 이내</strong>로 자동 정렬했습니다.</p>
 
 ## 오픈소스 기여
